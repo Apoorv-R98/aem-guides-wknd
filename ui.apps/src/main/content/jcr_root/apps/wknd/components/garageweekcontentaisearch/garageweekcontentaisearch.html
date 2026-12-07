@@ -1,0 +1,6 @@
+<!--/* Local Garage Week proxy: use the tested core v2 implementation, not WKND's v1 overlay. */-->
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="${clientlib.all @ categories='garage-week.wknd-search-theme'}"/>
+<div class="garage-week-contentaisearch">
+    <sly data-sly-resource="${resource.path @ resourceType='core/wcm/components/contentaisearch/v2/contentaisearch'}"/>
+</div>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+          xmlns:cq="http://www.day.com/jcr/cq/1.0"
+          xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          jcr:primaryType="cq:Page">
+    <jcr:content jcr:primaryType="cq:PageContent"
+                 jcr:title="Garage Week: Website Passage Search"
+                 cq:template="/conf/wknd/settings/wcm/templates/content-page-template"
+                 sling:resourceType="wknd/components/page">
+        <root jcr:primaryType="nt:unstructured" sling:resourceType="wknd/components/container" layout="responsiveGrid">
+            <container jcr:primaryType="nt:unstructured" sling:resourceType="wknd/components/container" layout="responsiveGrid"
+                       cq:styleIds="[1554340406437]">
+                <container jcr:primaryType="nt:unstructured" sling:resourceType="wknd/components/container" layout="responsiveGrid">
+                    <search jcr:primaryType="nt:unstructured"
+                            sling:resourceType="wknd/components/garageweekcontentaisearch"
+                            contentSourceType="ACQUISITION"
+                            contentSources="[]"
+                            resultsSize="{Long}10"
+                            resultsLayout="card"
+                            aiSearchModeEnabled="{Boolean}false"
+                            passageEnrichmentEnabled="{Boolean}false"
+                            placeholder="Ask a question about your website"/>
+                </container>
+            </container>
+        </root>
+    </jcr:content>
+</jcr:root>

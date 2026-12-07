@@ -1,0 +1,84 @@
+/* Local WKND Garage Week theme; do not change the global core component styles. */
+.garage-week-contentaisearch {
+    margin: 24px 0 64px;
+    color: #202020;
+    font-family: inherit;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__field {
+    height: 3.5rem;
+    min-height: 56px;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__input {
+    padding: 0 3.5rem;
+    border: 1px solid #696969;
+    border-bottom: 4px solid var(--brandPrimary, #FFEA00);
+    border-radius: 0;
+    background: #F7F7F7;
+    color: #202020;
+    font: inherit;
+    line-height: 1.4;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__input::placeholder {
+    color: #696969;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__input:focus {
+    background: #FFFFFF;
+    outline: 2px solid #202020;
+    outline-offset: 2px;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__icon {
+    top: 50%;
+    left: 20px;
+    width: 20px;
+    height: 20px;
+    transform: translateY(-50%);
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__clear {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 3.5rem;
+    height: 100%;
+    cursor: pointer;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__clear:focus {
+    outline: 2px solid #202020;
+    outline-offset: -6px;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__clear-icon {
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__original-source {
+    display: inline-block;
+    margin: 8px 0 16px;
+    color: #202020;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-decoration: underline;
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__original-source:hover {
+    background: var(--brandPrimary, #FFEA00);
+}
+
+.garage-week-contentaisearch .cmp-contentaisearch__original-source:focus {
+    outline: 2px solid #202020;
+    outline-offset: 2px;
+}
+
+@media (max-width: 475px) {
+    .garage-week-contentaisearch {
+        margin-bottom: 40px;
+    }
+}
